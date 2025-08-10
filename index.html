@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Matriks Sederhana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Kalkulator Matriks Sederhana</h1>
+        
+        <div class="matrix-input">
+            <h2>Masukkan Ukuran Matriks</h2>
+            <div class="size-input">
+                <label>Baris: <input type="number" id="rows" min="1" max="5" value="2"></label>
+                <label>Kolom: <input type="number" id="cols" min="1" max="5" value="2"></label>
+                <button onclick="createMatrices()">Buat Matriks</button>
+            </div>
+        </div>
+
+        <div class="matrices-container" id="matricesContainer">
+            <div class="matrix-section">
+                <h3>Matriks A</h3>
+                <div id="matrixA" class="matrix-grid"></div>
+            </div>
+            
+            <div class="matrix-section">
+                <h3>Matriks B</h3>
+                <div id="matrixB" class="matrix-grid"></div>
+            </div>
+        </div>
+
+        <div class="operations">
+            <h2>Pilih Operasi</h2>
+            <button onclick="addMatrices()">A + B (Penjumlahan)</button>
+            <button onclick="subtractMatrices()">A - B (Pengurangan)</button>
+            <button onclick="multiplyMatrices()">A × B (Perkalian)</button>
+            <button onclick="transposeMatrix('A')">Transpose A</button>
+            <button onclick="transposeMatrix('B')">Transpose B</button>
+           
+        </div>
+
+        <div class="result-section">
+            <h2>Hasil</h2>
+            <div id="result" class="matrix-grid"></div>
+            <div id="resultText"></div>
+            <div class="export-section">
+                <button onclick="exportToCSV()">Export ke CSV</button>
+                <button onclick="exportToJSON()">Export ke JSON</button>
+                <button onclick="exportToText()">Export ke Text</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
